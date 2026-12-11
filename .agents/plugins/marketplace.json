@@ -1,0 +1,17 @@
+{
+  "name": "consent-compass-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "consent-compass",
+      "source": {
+        "source": "github",
+        "repo": "himanshu5trpth/consent-compass"
+      },
+      "description": "Consent Compass: Know what you are allowed to share, not just what you can access.",
+      "version": "0.1.0"
+    }
+  ]
+}

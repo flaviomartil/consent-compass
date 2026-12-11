@@ -1,0 +1,18 @@
+{
+  "name": "consent-compass",
+  "displayName": "Consent Compass",
+  "version": "0.1.0",
+  "description": "Consent Compass: Know what you are allowed to share, not just what you can access.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/himanshu5trpth/consent-compass",
+  "repository": "https://github.com/himanshu5trpth/consent-compass",
+  "skills": [
+    "skills/consent"
+  ],
+  "commands": [
+    "/consent"
+  ]
+}

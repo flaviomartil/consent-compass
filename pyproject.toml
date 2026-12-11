@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "consent-compass"
+version = "0.1.0"
+description = "Consent Compass: Know what you are allowed to share, not just what you can access."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [{name = "Himanshu Tripathi"}]
+dependencies = []
+
+[project.optional-dependencies]
+server = ["fastapi>=0.115", "uvicorn>=0.30", "pydantic>=2.9", "httpx>=0.27", "rdflib>=7.0", "pyshacl>=0.26"]
+
+[project.scripts]
+consent = "skills.consent.scripts.consent:main"

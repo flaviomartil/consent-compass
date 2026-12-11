@@ -1,0 +1,22 @@
+{
+  "tenant_id": "hosp-privacy-01",
+  "subject_id": "synth-patient-1002",
+  "policy_version": "roi-policy-v3",
+  "feed_current": true,
+  "scope_complete": true,
+  "request": {
+    "id": "ROI-45",
+    "recipient": "Insurer B",
+    "recipient_verified": false,
+    "purpose": "operations",
+    "requested_classes": [
+      "general_med"
+    ],
+    "signed": true,
+    "expired": false,
+    "revoked": true,
+    "authorized_classes": [
+      "general_med"
+    ]
+  }
+}

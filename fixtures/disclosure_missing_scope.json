@@ -1,0 +1,23 @@
+{
+  "tenant_id": "hosp-privacy-01",
+  "subject_id": "synth-patient-1001",
+  "policy_version": "roi-policy-v3",
+  "feed_current": true,
+  "scope_complete": true,
+  "request": {
+    "id": "ROI-44",
+    "recipient": "Outside Attorney",
+    "recipient_verified": true,
+    "purpose": "legal",
+    "requested_classes": [
+      "general_med",
+      "part2_sud"
+    ],
+    "signed": true,
+    "expired": false,
+    "revoked": false,
+    "authorized_classes": [
+      "general_med"
+    ]
+  }
+}
